@@ -19,3 +19,4 @@
 | Changelog | Commits seit Upstream |
 
 *Nur unkritische Zahlen; keine Zugangsdaten, keine Rohdaten.*
+
